@@ -1,6 +1,3 @@
-I'll create a README.md file with instructions for setting up and running the URL shortener project:
-
-```markdown:README.md
 # URL Shortener
 
 A simple URL shortener application built with React (frontend) and Express (backend).
@@ -98,4 +95,3 @@ The client will run on `http://localhost:3001`
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
-```
